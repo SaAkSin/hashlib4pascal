@@ -1,0 +1,24 @@
+{
+  "name": "saaksin/hashlib4pascal",
+  "license": "MIT",
+  "compiler": "3.2.4",
+  "units": [
+    "src/Base",
+    "src/Checksum",
+    "src/Crypto",
+    "src/Crypto/Blake2BParams",
+    "src/Crypto/Blake2SParams",
+    "src/Hash128",
+    "src/Hash32",
+    "src/Hash64",
+    "src/Interfaces",
+    "src/Interfaces/IBlake2BParams",
+    "src/Interfaces/IBlake2SParams",
+    "src/KDF",
+    "src/Misc",
+    "src/NullDigest",
+    "src/Simd/Backend",
+    "src/Simd/Facade",
+    "src/Utils"
+  ]
+}
